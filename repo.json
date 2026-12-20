@@ -12,10 +12,10 @@
       "retainer",
       "inventory"
     ],
-    "RepoUrl": "https://github.com/rengoinbush/LunaSort-Repo",
+    "RepoUrl": "https://github.com/rengoinbush/LunaSort",
     "IsHide": "False",
     "IsTestingExclusive": "False",
-    "LastUpdate": 1797739231,
+    "LastUpdate": 1797739295,
     "DownloadCount": 0,
     "DownloadLinkInstall": "https://raw.githubusercontent.com/rengoinbush/LunaSort-Repo/main/plugins/LunaSort/LunaSort_0.4.1.0.zip",
     "DownloadLinkUpdate": "https://raw.githubusercontent.com/rengoinbush/LunaSort-Repo/main/plugins/LunaSort/LunaSort_0.4.1.0.zip",
