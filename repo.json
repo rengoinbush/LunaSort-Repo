@@ -1,0 +1,26 @@
+[
+  {
+    "Author": "Rengo",
+    "Name": "LunaSort",
+    "InternalName": "LunaSort",
+    "AssemblyVersion": "0.3.2.0",
+    "Description": "Sorts your retainers per item category: one stack per item on the right retainer, with optional gear and non-stacking items (furniture, minions, outfits). Private plugin.",
+    "Punchline": "One stack per item, on the right retainer.",
+    "ApplicableVersion": "any",
+    "DalamudApiLevel": 15,
+    "Tags": [
+      "retainer",
+      "inventory"
+    ],
+    "RepoUrl": "https://github.com/rengoinbush/LunaSort-Repo",
+    "IsHide": "False",
+    "IsTestingExclusive": "False",
+    "LastUpdate": 1797737664,
+    "DownloadCount": 0,
+    "DownloadLinkInstall": "https://raw.githubusercontent.com/rengoinbush/LunaSort-Repo/main/plugins/LunaSort/LunaSort_0.3.2.0.zip",
+    "DownloadLinkUpdate": "https://raw.githubusercontent.com/rengoinbush/LunaSort-Repo/main/plugins/LunaSort/LunaSort_0.3.2.0.zip",
+    "DownloadLinkTesting": "https://raw.githubusercontent.com/rengoinbush/LunaSort-Repo/main/plugins/LunaSort/LunaSort_0.3.8.0.zip",
+    "TestingAssemblyVersion": "0.3.8.0",
+    "TestingDalamudApiLevel": 15
+  }
+]
